@@ -1,0 +1,30 @@
+{
+  "cliente_creado": true,
+  "proveedor_creado": true,
+  "compra_total": 20,
+  "stock_inicial": 12,
+  "stock_tras_compra": 14,
+  "stock_tras_venta": 13,
+  "report_total": 39.9,
+  "report_cantidad": 1,
+  "reporte_dia": {
+    "2026-11-30": 39.9
+  },
+  "reporte_metodo": {
+    "efectivo": 39.9,
+    "tarjeta": 0,
+    "yape": 0,
+    "plin": 0
+  },
+  "reporte_empleado": {
+    "Administrador": 39.9
+  },
+  "caja_esperado": 69.9,
+  "caja_diferencia": 0.1,
+  "estado_cierre": "CERRADO",
+  "venta_bloqueada_al_cerrar": true,
+  "estado_reapertura": "REABIERTO",
+  "excel_validado": true,
+  "pdf_validado": true,
+  "interfaz_reportes_y_caja": true
+}

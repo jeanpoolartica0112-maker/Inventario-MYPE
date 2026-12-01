@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"pe.edu.utp.mypeinventario.web","l":"RestClient"},{"p":"pe.edu.utp.mypeinventario.web","l":"RestClient.Result"}];updateSearchResults();

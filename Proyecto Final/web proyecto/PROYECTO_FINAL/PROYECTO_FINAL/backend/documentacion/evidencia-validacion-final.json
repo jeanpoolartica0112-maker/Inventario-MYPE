@@ -1,0 +1,105 @@
+{
+  "fecha": "2026-11-30T12:12:45.7111378-05:00",
+  "entorno": "Java 17, Tomcat embebido, H2 memoria, localhost",
+  "rest_client": "Login, catálogo y logout ejecutados",
+  "xml": [
+    "faces-config.xml",
+    "plantilla.xhtml",
+    "web.xml",
+    "index.xhtml",
+    "productos.xhtml",
+    "pom.xml"
+  ],
+  "javascript": [
+    "app.js",
+    "build.mjs",
+    "server.mjs"
+  ],
+  "latencias": [
+    {
+      "ruta": "/index.html",
+      "solicitudes": 20,
+      "p50": 2.66,
+      "p95": 6.22,
+      "errores": 0
+    },
+    {
+      "ruta": "/app.js",
+      "solicitudes": 20,
+      "p50": 3.36,
+      "p95": 8.89,
+      "errores": 0
+    },
+    {
+      "ruta": "/styles.css",
+      "solicitudes": 20,
+      "p50": 2.32,
+      "p95": 2.77,
+      "errores": 0
+    },
+    {
+      "ruta": "/qr-yape-demo.svg",
+      "solicitudes": 20,
+      "p50": 3.66,
+      "p95": 5.96,
+      "errores": 0
+    },
+    {
+      "ruta": "/api/productos",
+      "solicitudes": 20,
+      "p50": 3.21,
+      "p95": 4.36,
+      "errores": 0
+    },
+    {
+      "ruta": "/api/productos/variantes",
+      "solicitudes": 20,
+      "p50": 3.17,
+      "p95": 4.38,
+      "errores": 0
+    },
+    {
+      "ruta": "/api/dashboard",
+      "solicitudes": 20,
+      "p50": 3.08,
+      "p95": 3.66,
+      "errores": 0
+    },
+    {
+      "ruta": "/api/reportes/ventas?desde=2026-11-30&hasta=2026-11-30",
+      "solicitudes": 20,
+      "p50": 3.87,
+      "p95": 4.86,
+      "errores": 0
+    },
+    {
+      "ruta": "/api/clientes",
+      "solicitudes": 20,
+      "p50": 3.56,
+      "p95": 4.99,
+      "errores": 0
+    },
+    {
+      "ruta": "/api/proveedores",
+      "solicitudes": 20,
+      "p50": 3.14,
+      "p95": 5.68,
+      "errores": 0
+    },
+    {
+      "ruta": "/api/compras",
+      "solicitudes": 20,
+      "p50": 2.69,
+      "p95": 3.5,
+      "errores": 0
+    },
+    {
+      "ruta": "/api/caja",
+      "solicitudes": 20,
+      "p50": 2.2,
+      "p95": 3.72,
+      "errores": 0
+    }
+  ],
+  "jsf": "No ejecutado: Maven Central inaccesible"
+}

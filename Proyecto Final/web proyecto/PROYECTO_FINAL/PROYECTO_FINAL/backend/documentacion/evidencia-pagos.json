@@ -1,0 +1,57 @@
+{
+  "fecha": "2026-11-30T11:06:50.4029788-05:00",
+  "resultados": [
+    {
+      "metodo": "efectivo",
+      "total": 39.9,
+      "vuelto": 10.0,
+      "referencia": null,
+      "comprobante": "DEMO-AA1753F5597348A584BECE8166475A1C",
+      "vendedor": "Cajero de prueba",
+      "asignacion_correcta": true
+    },
+    {
+      "metodo": "tarjeta",
+      "total": 39.9,
+      "vuelto": 0,
+      "referencia": "DEMO-tarjeta-001",
+      "comprobante": "DEMO-F2433FB903FE47CA8B83AC0E47A77C29",
+      "vendedor": "Cajero de prueba",
+      "asignacion_correcta": true
+    },
+    {
+      "metodo": "yape",
+      "total": 39.9,
+      "vuelto": 0,
+      "referencia": "DEMO-yape-001",
+      "comprobante": "DEMO-777492BD3A444A44A184520EB7BA2AFC",
+      "vendedor": "Cajero de prueba",
+      "asignacion_correcta": true
+    },
+    {
+      "metodo": "plin",
+      "total": 39.9,
+      "vuelto": 0,
+      "referencia": "DEMO-plin-001",
+      "comprobante": "DEMO-FEDFB24804F94195B7D83F8E230F2EEB",
+      "vendedor": "Cajero de prueba",
+      "asignacion_correcta": true
+    }
+  ],
+  "stock_inicial": 12,
+  "stock_final": 8,
+  "historial": 4,
+  "comprobantes_unicos": true,
+  "qr": {
+    "yape": 200,
+    "plin": 200
+  },
+  "flujo_ui": {
+    "total": 39.9,
+    "boton_imprimir_visible": true,
+    "comprobante_visible": true,
+    "cuenta": "Cajero de prueba",
+    "simulacion": true,
+    "metodo": "yape"
+  }
+}

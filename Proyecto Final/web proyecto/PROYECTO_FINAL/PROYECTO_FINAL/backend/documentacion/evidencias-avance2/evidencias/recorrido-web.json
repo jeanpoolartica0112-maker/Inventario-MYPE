@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": 17,
+  "warChecks": 15,
+  "proxyChecks": 2,
+  "container": "Apache Tomcat 8.5.96 externo",
+  "artifact": "mypeinventario.war",
+  "context": "/mypeinventario",
+  "javascriptErrors": []
+}

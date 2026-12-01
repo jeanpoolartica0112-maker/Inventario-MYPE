@@ -1,0 +1,34 @@
+{
+  "fecha": "2026-11-30T10:45:25.1414792-05:00",
+  "runtime": "Java 17.0.21.1; Spring Boot 2.7.18; Tomcat embebido 9.0.83",
+  "base": "H2 en memoria; loopback",
+  "pagina_http": 200,
+  "registro_http": 201,
+  "location_present": true,
+  "producto_en_listado": true,
+  "sesion_http": 200,
+  "logout_http": 200,
+  "resultados": [
+    {
+      "ruta": "/api/productos",
+      "solicitudes": 20,
+      "mediana_ms": 3.68,
+      "p95_ms": 6.05,
+      "errores": 0
+    },
+    {
+      "ruta": "/api/productos/variantes",
+      "solicitudes": 20,
+      "mediana_ms": 3.47,
+      "p95_ms": 5.33,
+      "errores": 0
+    },
+    {
+      "ruta": "/api/dashboard",
+      "solicitudes": 20,
+      "mediana_ms": 2.84,
+      "p95_ms": 3.75,
+      "errores": 0
+    }
+  ]
+}

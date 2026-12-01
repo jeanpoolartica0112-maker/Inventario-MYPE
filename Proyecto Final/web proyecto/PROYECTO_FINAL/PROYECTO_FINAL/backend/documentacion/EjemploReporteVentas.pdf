@@ -1,0 +1,49 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [4 0 R ] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 820 >>
+stream
+0.12 0.25 0.22 rg
+BT /F1 20 Tf 32 560 Td (MypeInventario | Reporte de ventas) Tj ET
+BT /F1 11 Tf 32 540 Td (2026-11-30 a 2026-11-30 | Total: S/ 39.90 | Operaciones: 1) Tj ET
+0.86 0.92 0.88 rg 30 506 782 21 re f
+0.12 0.25 0.22 rg
+BT /F1 10 Tf 35 513 Td (Fecha) Tj ET
+BT /F1 10 Tf 105 513 Td (Comprobante) Tj ET
+BT /F1 10 Tf 335 513 Td (Vendedor) Tj ET
+BT /F1 10 Tf 470 513 Td (Cliente) Tj ET
+BT /F1 10 Tf 610 513 Td (Metodo) Tj ET
+BT /F1 10 Tf 710 513 Td (Total \(PEN\)) Tj ET
+BT /F1 9 Tf 35 490 Td (2026-11-30) Tj ET
+BT /F1 9 Tf 105 490 Td (DEMO-F9A2E8D06A144947933647C4E3ABCF72) Tj ET
+BT /F1 9 Tf 335 490 Td (Administrador) Tj ET
+BT /F1 9 Tf 470 490 Td (Cliente actualizado) Tj ET
+BT /F1 9 Tf 610 490 Td (efectivo) Tj ET
+BT /F1 9 Tf 710 490 Td (39.90) Tj ET
+BT /F1 9 Tf 35 32 Td (Reporte interno | Pagina 1 de 1) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000116 00000 n 
+0000000213 00000 n 
+0000000339 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1209
+%%EOF

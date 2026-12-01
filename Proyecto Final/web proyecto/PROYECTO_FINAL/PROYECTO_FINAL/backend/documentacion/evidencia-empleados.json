@@ -1,0 +1,13 @@
+{
+  "administrador": "ADMIN",
+  "empleado": "EMPLEADO",
+  "creacion": true,
+  "listado": true,
+  "venta_asignada": true,
+  "historial_empleado": 1,
+  "historial_administrador": 2,
+  "edicion": true,
+  "restablecimiento": true,
+  "desactivacion": true,
+  "password_no_expuesto": true
+}

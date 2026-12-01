@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"pe.edu.utp.mypeinventario"},{"l":"pe.edu.utp.mypeinventario.config"},{"l":"pe.edu.utp.mypeinventario.controller"},{"l":"pe.edu.utp.mypeinventario.domain"},{"l":"pe.edu.utp.mypeinventario.dto"},{"l":"pe.edu.utp.mypeinventario.repository"},{"l":"pe.edu.utp.mypeinventario.service"}];updateSearchResults();

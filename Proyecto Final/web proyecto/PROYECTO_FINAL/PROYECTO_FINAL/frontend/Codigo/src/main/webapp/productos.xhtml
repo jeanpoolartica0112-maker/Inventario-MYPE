@@ -1,0 +1,77 @@
+<ui:composition xmlns="http://www.w3.org/1999/xhtml" xmlns:h="http://xmlns.jcp.org/jsf/html" xmlns:f="http://xmlns.jcp.org/jsf/core" xmlns:ui="http://xmlns.jcp.org/jsf/facelets" xmlns:b="http://bootsfaces.net/ui" template="/WEB-INF/plantilla.xhtml">
+ <ui:define name="contenido">
+  <h:link outcome="index" value="#{msg.ingresar}" rendered="#{not inventario.autenticado}"/>
+  <h:panelGroup layout="block" rendered="#{inventario.autenticado}">
+   <h:form><b:commandButton value="#{msg.actualizar}" action="#{inventario.actualizar}"/> <b:commandButton value="#{msg.salir}" action="#{inventario.salir}"/></h:form>
+      <p>Perfil: #{inventario.perfil}</p>
+   <b:panel title="Empleados" rendered="#{inventario.administrador}" look="primary">
+    <h:form>
+     <b:inputText label="Nombre completo" value="#{inventario.empleadoNombre}" required="true"/>
+     <b:inputText label="Correo" value="#{inventario.empleadoCorreo}" required="true"/>
+     <b:inputSecret label="Contraseña inicial" value="#{inventario.empleadoClave}" required="true"/>
+     <b:commandButton value="Crear cuenta" action="#{inventario.crearEmpleado}" look="success"/>
+    </h:form>
+    <h:dataTable value="#{inventario.empleados}" var="e" styleClass="table table-striped">
+     <h:column><f:facet name="header">Nombre</f:facet>#{e.nombre}</h:column>
+     <h:column><f:facet name="header">Correo</f:facet>#{e.email}</h:column>
+     <h:column><f:facet name="header">Activo</f:facet>#{e.activo}</h:column>
+    </h:dataTable>
+   </b:panel>
+   <h2>#{msg.productos}</h2>
+   <b:panel title="Registrar producto" look="primary">
+    <h:form>
+     <b:inputText label="#{msg.nombre}" value="#{inventario.nombre}" required="true"/>
+     <b:inputText label="#{msg.categoria}" value="#{inventario.categoria}" required="true"/>
+     <b:inputText label="#{msg.precio}" value="#{inventario.precio}" required="true"/>
+     <b:inputText label="Descripcion" value="#{inventario.descripcion}"/>
+     <b:commandButton value="#{msg.guardar}" action="#{inventario.guardar}" look="success"/>
+    </h:form>
+   </b:panel>
+   <h:dataTable value="#{inventario.productos}" var="p" styleClass="table table-striped">
+    <h:column><f:facet name="header">#{msg.nombre}</f:facet>#{p.nombre}</h:column>
+    <h:column><f:facet name="header">#{msg.categoria}</f:facet>#{p.categoria}</h:column>
+    <h:column><f:facet name="header">#{msg.precio}</f:facet>#{p.precioBase}</h:column>
+   </h:dataTable>
+   <b:panel title="Punto de venta" look="success">
+    <h:form>
+     <h:outputLabel for="sku" value="Variante SKU"/>
+     <h:selectOneMenu id="sku" value="#{inventario.skuVenta}" required="true">
+      <f:selectItems value="#{inventario.variantes}" var="sku" itemValue="#{sku.id}" itemLabel="#{sku.codigoBarra}"/>
+     </h:selectOneMenu>
+     <b:inputText label="Cantidad" value="#{inventario.cantidadVenta}" required="true"/>
+     <b:inputText label="Cliente (opcional)" value="#{inventario.clienteVenta}"/>
+     <h:outputLabel for="metodo" value="Método de pago"/>
+     <h:selectOneMenu id="metodo" value="#{inventario.metodoVenta}">
+      <f:selectItem itemValue="efectivo" itemLabel="Efectivo"/><f:selectItem itemValue="tarjeta" itemLabel="Tarjeta"/>
+      <f:selectItem itemValue="yape" itemLabel="Yape"/><f:selectItem itemValue="plin" itemLabel="Plin"/>
+     </h:selectOneMenu>
+     <b:inputText label="Total recibido, solo efectivo (S/)" value="#{inventario.recibido}"/>
+     <b:inputText label="Referencia de pago simulado, solo digital" value="#{inventario.referencia}"/>
+     <h:selectBooleanCheckbox value="#{inventario.confirmado}"/> Confirmación del pago simulado digital.
+     <b:commandButton value="Registrar venta" action="#{inventario.vender}" look="success"/>
+    </h:form>
+    <h:panelGroup layout="block" rendered="#{not empty inventario.ultimaVenta}">
+     <h3>Comprobante interno - DEMOSTRACIÓN</h3>
+     <p>#{inventario.ultimaVenta.numeroComprobante}</p>
+     <p>Cliente: #{inventario.ultimaVenta.cliente} | Vendedor: #{inventario.ultimaVenta.vendedor}</p>
+     <p>Total: S/ #{inventario.ultimaVenta.total} | Vuelto: S/ #{inventario.ultimaVenta.vuelto}</p>
+     <p>Pago: #{inventario.ultimaVenta.metodoPago} | Referencia: #{inventario.ultimaVenta.referenciaPago}</p>
+     <h:dataTable value="#{inventario.ultimaVenta.detalle}" var="item" styleClass="table">
+      <h:column><f:facet name="header">Producto</f:facet>#{item.nombreProducto}</h:column>
+      <h:column><f:facet name="header">Cantidad</f:facet>#{item.cantidad}</h:column>
+      <h:column><f:facet name="header">Precio</f:facet>#{item.precioUnitario}</h:column>
+     </h:dataTable>
+     <p>No válido como comprobante fiscal; no acredita cobro bancario real.</p>
+    </h:panelGroup>
+   </b:panel>
+   <h2>#{msg.variantes}</h2>
+   <h:dataTable value="#{inventario.variantes}" var="v" styleClass="table table-striped">
+    <h:column><f:facet name="header">Codigo de barras</f:facet>#{v.codigoBarra}</h:column>
+    <h:column><f:facet name="header">Stock</f:facet>#{v.stockActual}</h:column>
+    <h:column><f:facet name="header">Stock minimo</f:facet>#{v.stockMinimo}</h:column>
+   </h:dataTable>
+  </h:panelGroup>
+ </ui:define>
+</ui:composition>
+
+
